@@ -1,7 +1,9 @@
 # 🛰️ SkyQueryChat — plain-English questions about India satellite NO₂ data
+https://skyquerychat-nl-interface-for-air-quality-data-esufsrfgk67wlp5.streamlit.app/
 
 This project converts plain-English questions into queries against a gridded NO₂ dataset and returns
 the value/trend with every number independently re-checked against the raw grid.
+
 
 **Deliverables → where they are**
 
